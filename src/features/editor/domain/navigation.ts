@@ -1,6 +1,6 @@
 export type MoveDirection = "up" | "down" | "left" | "right";
 
-export interface CellPosition {
+interface CellPosition {
   row: number;
   column: number;
 }

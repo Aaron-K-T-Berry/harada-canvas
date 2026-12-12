@@ -1,6 +1,6 @@
 import { cloneCells } from "@/features/editor/domain/grid-ops";
 
-export interface EditorSnapshot {
+interface EditorSnapshot {
   rows: number;
   columns: number;
   cells: string[][];

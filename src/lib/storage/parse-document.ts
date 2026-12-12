@@ -74,7 +74,7 @@ const LABELS = {
   },
 } as const;
 
-export type ParseDocumentResult =
+type ParseDocumentResult =
   | { ok: true; data: AppData; exportedAt: unknown }
   | { ok: false; reason: string };
 

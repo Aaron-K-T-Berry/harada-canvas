@@ -1,6 +1,6 @@
 import type { MoveDirection } from "@/features/editor/domain/navigation";
 
-export type CellKeyAction =
+type CellKeyAction =
   | { type: "move"; direction: MoveDirection }
   | { type: "edit" }
   | { type: "tab"; reverse: boolean }
