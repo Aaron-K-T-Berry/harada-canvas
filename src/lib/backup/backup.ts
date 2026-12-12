@@ -1,9 +1,7 @@
 import { parseAppDocument } from "@/lib/storage/parse-document";
 import { APP_DATA_VERSION, type AppData, type HaradaCanvasBackup } from "@/models/app-data";
 
-export type BackupParseResult =
-  | { ok: true; backup: HaradaCanvasBackup }
-  | { ok: false; reason: string };
+type BackupParseResult = { ok: true; backup: HaradaCanvasBackup } | { ok: false; reason: string };
 
 export function parseBackupJson(raw: string): BackupParseResult {
   const parsed = parseAppDocument(raw, "backup");

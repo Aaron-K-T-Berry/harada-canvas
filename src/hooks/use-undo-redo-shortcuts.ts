@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 
-export type UndoRedoAction = "undo" | "redo";
+type UndoRedoAction = "undo" | "redo";
 
 function isEditableKeyboardTarget(target: EventTarget | null): boolean {
   return (

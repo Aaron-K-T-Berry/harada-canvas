@@ -44,16 +44,16 @@ pnpm build
 pnpm preview
 ```
 
-| Script | Purpose |
-| --- | --- |
-| `pnpm dev` | Start the Vite development server |
-| `pnpm test` | Run the Vitest suite |
-| `pnpm test:coverage` | Run tests with coverage |
-| `pnpm typecheck` | Type-check the project |
-| `pnpm check` | Run Biome format and lint checks |
-| `pnpm check:fix` | Apply Biome fixes |
-| `pnpm build` | Type-check and create a production build |
-| `pnpm preview` | Preview the production build locally |
+| Script               | Purpose                                  |
+| -------------------- | ---------------------------------------- |
+| `pnpm dev`           | Start the Vite development server        |
+| `pnpm test`          | Run the Vitest suite                     |
+| `pnpm test:coverage` | Run tests with coverage                  |
+| `pnpm typecheck`     | Type-check the project                   |
+| `pnpm check`         | Run Biome format and lint checks         |
+| `pnpm check:fix`     | Apply Biome fixes                        |
+| `pnpm build`         | Type-check and create a production build |
+| `pnpm preview`       | Preview the production build locally     |
 
 Production builds default to the GitHub Pages base path `/harada-canvas/`. Override with `VITE_BASE_PATH` when needed:
 
@@ -73,9 +73,9 @@ Hash routing (`#/`, `#/square/:id`) keeps deep links working under GitHub Pages 
 
 Production and pull-request previews are published from the `gh-pages` branch.
 
-| Surface | Trigger | URL shape |
-| --- | --- | --- |
-| Production | Push to `master` | `https://<owner>.github.io/harada-canvas/` |
+| Surface    | Trigger                              | URL shape                                                    |
+| ---------- | ------------------------------------ | ------------------------------------------------------------ |
+| Production | Push to `master`                     | `https://<owner>.github.io/harada-canvas/`                   |
 | PR preview | Open/sync PR (same-repo, owner only) | `https://<owner>.github.io/harada-canvas/pr-preview/pr-<n>/` |
 
 Preview directories are removed when the pull request closes. Only same-repo pull requests opened by the repository owner receive preview deploys; fork PRs, Dependabot, and other contributors still get CI checks only.

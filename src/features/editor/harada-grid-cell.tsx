@@ -46,7 +46,7 @@ function cellAriaLabel(rowIndex: number, columnIndex: number, value: string, gui
   return `${location}: empty`;
 }
 
-export interface HaradaGridCellProps {
+interface HaradaGridCellProps {
   rowIndex: number;
   columnIndex: number;
   rows: number;

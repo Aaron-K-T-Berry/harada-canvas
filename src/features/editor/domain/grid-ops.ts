@@ -1,6 +1,6 @@
 import type { HaradaSquare } from "@/models/harada-square";
 
-export type GridMutationResult = { ok: true; square: HaradaSquare } | { ok: false; reason: string };
+type GridMutationResult = { ok: true; square: HaradaSquare } | { ok: false; reason: string };
 
 function touch(square: HaradaSquare, patch: Partial<HaradaSquare>): HaradaSquare {
   return {
