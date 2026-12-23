@@ -75,8 +75,7 @@ const LABELS = {
 } as const;
 
 type ParseDocumentResult =
-  | { ok: true; data: AppData; exportedAt: unknown }
-  | { ok: false; reason: string };
+  { ok: true; data: AppData; exportedAt: unknown } | { ok: false; reason: string };
 
 export function parseAppDocument(raw: string, kind: DocumentKind): ParseDocumentResult {
   const labels = LABELS[kind];
